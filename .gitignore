@@ -1,0 +1,32 @@
+# Toolbox (venvs, node, models, caches): installed by tools/setup/install.*
+.toolbox/
+.tmp/
+node_modules/
+__pycache__/
+*.pyc
+.env
+*.env
+
+# Your own work stays on your machine
+projects/*
+!projects/README.md
+inbox/*
+!inbox/README.md
+references/moodboards/**/*.jpg
+references/moodboards/**/*.jpeg
+references/moodboards/**/*.png
+references/moodboards/**/*.webp
+references/moodboards/**/*.gif
+
+# Heavy media
+*.mp4
+*.mov
+*.mkv
+*.webm
+*.avi
+*.wav
+*.flac
+*.mp3
+*.m4a
+*.aac
+*.blend1

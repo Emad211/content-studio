@@ -1,0 +1,10 @@
+# install torch first (see install.ps1 / install.sh), then:
+whisperx
+demucs
+beat-this
+faster-whisper
+spandrel
+transformers
+opencv-python
+numpy
+pillow
