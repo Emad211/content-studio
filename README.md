@@ -62,34 +62,38 @@
 | git | |
 | کارت گرافیک | اختیاری. فقط برای حذف پس‌زمینه با GPU، تفکیک صدا و ارتقای کیفیت (NVIDIA) |
 
-## 🚀 نصب در سه قدم
+## 🚀 نصب با یه دستور
 
-**۱. دریافت**
-
-```bash
-git clone https://github.com/Emad211/content-studio.git
-cd content-studio
-```
-
-**۲. نصب ابزارها** (حدود ۳ گیگ، همه داخل پوشه‌ی `.toolbox/` خود ریپو)
-
-ویندوز:
+ویندوز (PowerShell):
 
 ```powershell
-pwsh -File tools/setup/install.ps1
+irm https://raw.githubusercontent.com/Emad211/content-studio/main/get.ps1 | iex
 ```
 
 مک و لینوکس:
 
 ```bash
-bash tools/setup/install.sh
+curl -fsSL https://raw.githubusercontent.com/Emad211/content-studio/main/get.sh | bash
 ```
 
-اسکریپت اول چک می‌کنه چیزی کم نباشه و اگه کم بود، دستور نصبش رو بهت می‌ده. ابزارهای GPU جدا نصب می‌شن: `-Part gpu`.
+این دستور ریپو رو توی پوشه‌ی `content-studio` دانلود می‌کنه و ابزارها رو نصب می‌کنه (حدود ۳ گیگ، همه داخل پوشه‌ی `.toolbox/` خود ریپو). اول چک می‌کنه چیزی کم نباشه و اگه کم بود، دستور نصبش رو بهت می‌ده. ابزارهای GPU جدا نصب می‌شن: `-Part gpu`.
 
-**۳. باز کردن ایجنتت توی همین پوشه**
+<details>
+<summary>نصب دستی (اگه خودت می‌خوای قدم‌به‌قدم بری)</summary>
 
 ```bash
+git clone https://github.com/Emad211/content-studio.git
+cd content-studio
+pwsh -File tools/setup/install.ps1   # ویندوز
+bash tools/setup/install.sh          # مک و لینوکس
+```
+
+</details>
+
+**بعدش: ایجنتت رو توی همین پوشه باز کن**
+
+```bash
+cd content-studio
 claude      # یا: codex  /  gemini  /  باز کردن پوشه در Cursor
 ```
 
@@ -164,9 +168,9 @@ inbox/            فوتیج خام (گیت‌ایگنور)
 **Requirements:** a coding agent with an active plan (the studio is free; the agents usually are not), Node 22+, Python 3.12, ffmpeg, git. An NVIDIA GPU is optional.
 
 ```bash
-git clone https://github.com/Emad211/content-studio.git && cd content-studio
-pwsh -File tools/setup/install.ps1      # Windows
-bash tools/setup/install.sh             # macOS / Linux
+irm https://raw.githubusercontent.com/Emad211/content-studio/main/get.ps1 | iex              # Windows (PowerShell)
+curl -fsSL https://raw.githubusercontent.com/Emad211/content-studio/main/get.sh | bash   # macOS / Linux
+cd content-studio
 claude                                  # or: codex / gemini / open the folder in Cursor
 ```
 
