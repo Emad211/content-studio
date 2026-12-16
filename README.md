@@ -40,7 +40,7 @@
 
 | | تعداد | کجا |
 |---|---|---|
-| مهارت (Skill) | **۵۰** | `.claude/skills/`: موشن، تدوین، زیرنویس فارسی، هوک، کپشن، صدا |
+| مهارت (Skill) | **۵۲** | `.claude/skills/`: موشن، تدوین، زیرنویس فارسی، هوک، کپشن، صدا |
 | سبک بصری | **۴۳** | `styles/`: هر کدوم با پالت hex، فونت، منحنی حرکت و لیست ممنوعه |
 | ابزار آماده | **۲۵** | `tools/`: تدوین با EDL، رونویسی محلی، حذف پس‌زمینه، خروجی و چک اینستاگرام |
 | فایل قانون | **۱۰** | `rules/`: اعداد اینستاگرام، لیست ممنوعه، QA، بودجه‌ی فریم، صدا |
@@ -133,7 +133,7 @@ claude      # یا: codex  /  gemini  /  باز کردن پوشه در Cursor
 ## 🗂 نقشه‌ی پوشه‌ها
 
 ```text
-.claude/skills/   ۵۰ مهارت
+.claude/skills/   ۵۲ مهارت
 styles/           ۴۳ سبک (هر کدوم یه STYLE.md نُه‌بخشی)
 rules/            قانون‌ها: اینستاگرام، ممنوعه‌ها، QA، صدا، فریم
 tools/            اسکریپت‌ها + tools/setup (نصب)
@@ -163,7 +163,7 @@ inbox/            فوتیج خام (گیت‌ایگنور)
 
 **Content Studio** is a folder that turns your coding agent (**Claude Code, Codex, Gemini CLI, Cursor**, or any agent that reads `AGENTS.md`) into a motion designer and video editor with rules. Open your agent inside it and it follows one principle: **taste is numbers, not adjectives.** It writes hex codes, easing curves, frame counts, loudness targets and an explicit ban list (no aimless neon glow, no purple gradients, no bouncy springs on everything). It never relies on words like "clean" or "modern".
 
-**Inside:** 50 skills, 43 visual styles, 25 ready tools, 10 rule files and 3 samples with full recipes. Motion is rendered with [HyperFrames](https://github.com/heygen-com/hyperframes) (HTML → video, deterministic per frame). Editing covers EDL cuts, local transcription, Persian word-timed captions, background matting, and Instagram export and safe-zone checks.
+**Inside:** 52 skills, 43 visual styles, 25 ready tools, 10 rule files and 3 samples with full recipes. Motion is rendered with [HyperFrames](https://github.com/heygen-com/hyperframes) (HTML → video, deterministic per frame). Editing covers EDL cuts, local transcription, Persian word-timed captions, background matting, and Instagram export and safe-zone checks.
 
 **Requirements:** a coding agent with an active plan (the studio is free; the agents usually are not), Node 22+, Python 3.12, ffmpeg, git. An NVIDIA GPU is optional.
 
