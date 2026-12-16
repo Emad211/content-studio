@@ -14,3 +14,5 @@ fi
 bash "$DIR/tools/setup/install.sh" </dev/null
 echo
 echo "Done. Next:  cd \"$DIR\"  then open your agent there (claude / codex / gemini / Cursor)."
+echo
+echo "* If Content Studio helps you, a star keeps it going:  https://github.com/Emad211/content-studio"

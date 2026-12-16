@@ -18,3 +18,5 @@ if (Test-Path (Join-Path $dir '.git')) {
 & (Join-Path $dir 'tools/setup/install.ps1')
 Write-Host ''
 Write-Host "Done. Next:  cd `"$dir`"  then open your agent there (claude / codex / gemini / Cursor)." -ForegroundColor Green
+Write-Host ''
+Write-Host '* If Content Studio helps you, a star keeps it going:  https://github.com/Emad211/content-studio' -ForegroundColor Yellow
