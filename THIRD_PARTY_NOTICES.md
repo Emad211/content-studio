@@ -15,6 +15,8 @@ Each keeps its own license. The full text of each license is in `licenses/`.
 | [ItsssssJack/claude-video-2](https://github.com/ItsssssJack/claude-video-2) | MIT | 21 styles in `styles/_imported-claude-video-2/` | `licenses/ItsssssJack_claude-video-2.txt` |
 | Vazirmatn, Markazi Text, Lalezar, Aref Ruqaa, Noto Nastaliq Urdu, Instrument Serif | SIL OFL 1.1 | fonts in `brand/fonts/` | `licenses/fonts-OFL.txt` |
 
+Downloaded at first use, not bundled: [givia/whisper-large-v3-turbo-persian](https://huggingface.co/givia/whisper-large-v3-turbo-persian) (v6, by givia, fine-tuned from openai/whisper-large-v3-turbo), [CC-BY-4.0](https://creativecommons.org/licenses/by/4.0/). `tools/transcribe_local.py` fetches it from Hugging Face and converts it to CTranslate2 fp16 for faster-whisper; the weights are otherwise unchanged.
+
 Several bundled skills were edited here: their Windows paths were removed and they were adapted to this studio's rules.
 
 Not bundled: the Remotion skills (`remotion-dev/skills` ships without a license, and Remotion itself needs a paid company licence above its small-team threshold). The studio renders with HyperFrames instead.

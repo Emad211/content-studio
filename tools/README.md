@@ -31,7 +31,7 @@ Environment: ffmpeg/ffprobe on PATH. Python: the toolbox venvs from `tools/setup
 | `test_render_edl.py` | Unit tests for `render_edl.py` | `venv-light python tools/test_render_edl.py` |
 | `transcribe.py` | Video/audio → word-level transcript via ElevenLabs Scribe v2 (**paid-gated**: run only when task names a budget) | `venv-light python tools/transcribe.py inbox/talk.mp4 --lang fa` |
 | `transcribe_gemini.py` | Gemini video transcriber + visual beats fallback (`transcript.json`, `transcript.md`, `visual.json`) | `venv-light python tools/transcribe_gemini.py in.mp4 --lang fa` |
-| `transcribe_local.py` | Free local GPU fallback transcriber (`faster-whisper` large-v3) with `transcribe.py` output shape | `venv-gpu python tools/transcribe_local.py in.mp4 --lang fa` |
+| `transcribe_local.py` | Free local GPU fallback transcriber (`faster-whisper`; Persian = givia's Persian whisper-turbo v6, fetched and converted on first run, else large-v3) with `transcribe.py` output shape | `venv-gpu python tools/transcribe_local.py in.mp4 --lang fa` |
 | `wall_insert.py` | Track & replace empty wall picture frames with occlusion + grain/softness match (`venv-gpu`) | `venv-gpu python tools/wall_insert.py in.mp4 out.mp4 --img top=poster.png` |
 
 ## Useful one-liners
