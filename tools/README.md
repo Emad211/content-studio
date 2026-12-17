@@ -8,6 +8,7 @@ Environment: ffmpeg/ffprobe on PATH. Python: the toolbox venvs from `tools/setup
 | `align_words.py` | Word-exact forced alignment of an existing transcript via WhisperX wav2vec2 (`venv-gpu`) | `venv-gpu python tools/align_words.py TAKE.edit/ --lang fa` |
 | `bg_replace_rvm.py` | Person matting (RVM, GPU) → replace background with a still or looping video, choke/feather, light-wrap, NVENC | `venv-gpu python tools/bg_replace_rvm.py in.mp4 out.mp4 --bg-video bg.mp4 --lightwrap 0.3 --nvenc` |
 | `blender_scene_template.py` | Headless Blender 5.2 scene template (isometric, EEVEE, PNG frames) | see skill `blender-motion` |
+| `script_lint_fa.py` | Persian reel script linter: hook length and time, opener, long lines, jargon before the end, proof timing, one ask, total length at your pace | `python3 -I tools/script_lint_fa.py script.md --target 60 --pace 150` |
 | `caption_fa.py` | Persian Instagram Reels/feed caption linter (`brand/caption-playbook.md` & `rules/instagram-spec.md`) | `PYTHONUTF8=1 venv-light python tools/caption_fa.py draft.txt --series --keywords "تیم چندایجنتی,Claude Code"` |
 | `check_skills.py` | Validate (and `--fix`) every SKILL.md front matter like strict skill loaders do; broken ones are silently dropped | `venv-light python tools/check_skills.py --fix` |
 | `compose_stage.py` | Speaker "stage": RVM matte (GPU) + grade + rim light + backdrop + virtual camera moves | `venv-gpu python tools/compose_stage.py cut.mp4 stage.mp4` |
